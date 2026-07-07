@@ -68,8 +68,10 @@ Each homework is worth 20% of the grade. The final exam is worth 40%.
 [Homework 1](/Summer_school%20homework%201.pdf) Due Wednesday at 09:50. [Homework 1 answers](/homework%201%20answer%20sheet.pdf)
 
 [Homework 2](/homework%202.pdf) Due Friday at 09:50.
+[Homework 2 answers](/homework%202%20answer%20sheet.pdf)
 
-[Homework 3](/homework%203.pdf) Due Monday at 23:59..
+[Homework 3](/homework%203.pdf) Due Monday at 23:59.
+[Homework 3 answers](/homework%203%20answer%20sheet.pdf)
 
 ## Readings (optional)
 
