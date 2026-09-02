@@ -9,7 +9,9 @@ Code and data from published work are available next to the relevant [publicatio
 
 ## R code for counterfactual models of causal judgment
 
-This [Github repository](https://github.com/tadegquillien/causal-judgment/tree/main) contains R scripts for computing predictions for two computational models of causal judgment (the Necessity-Sufficiency and Counterfactual Effect Size models). Note: this is ongoing work and will be updated in the hopefully-not-too-distant future.
+(coming soon)
+
+<!-- This [Github repository](https://github.com/tadegquillien/causal-judgment/tree/main) contains R scripts for computing predictions for two computational models of causal judgment (the Necessity-Sufficiency and Counterfactual Effect Size models). Note: this is ongoing work and will be updated in the hopefully-not-too-distant future. -->
 
 ## More computational cognitive science / causality research at Edinburgh
 [Bramley lab](https://www.bramleylab.ppls.ed.ac.uk/)
