@@ -41,7 +41,7 @@
       <link>https://quillienlab.github.io/resources/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://quillienlab.github.io/resources/</guid>
-      <description>Code and data from papers Code and data from published work are available next to the relevant publications.&#xA;R package for counterfactual models of causal judgment The causaljudgment R package allows users to compute predictions for two computational models of causal judgment (the Necessity-Sufficiency and Counterfactual Effect Size models).&#xA;Note: I plan to enable cran installation and program an interactive app in the (hopefully not too distant) future.&#xA;More computational cognitive science / causality research at Edinburgh Bramley lab</description>
+      <description>Code and data from papers Code and data from published work are available next to the relevant publications.&#xA;R package for counterfactual models of causal judgment The causaljudgment R package computes predictions for two computational models of causal judgment (the Necessity-Sufficiency and Counterfactual Effect Size models). See also the interactive app.&#xA;Note: I plan to enable cran installation in the (hopefully not too distant) future.&#xA;More computational cognitive science / causality research at Edinburgh Bramley lab</description>
     </item>
     <item>
       <title>Superseded conference publications</title>

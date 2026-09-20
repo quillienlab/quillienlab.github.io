@@ -9,9 +9,9 @@ Code and data from published work are available next to the relevant [publicatio
 
 ## R package for counterfactual models of causal judgment
 
-The `causaljudgment` [R package](https://tadegquillien.github.io/causaljudgment/index.html) allows users to compute predictions for two computational models of causal judgment (the Necessity-Sufficiency and Counterfactual Effect Size models).
+The `causaljudgment` [R package](https://tadegquillien.github.io/causaljudgment/index.html) computes predictions for two computational models of causal judgment (the Necessity-Sufficiency and Counterfactual Effect Size models). See also the [interactive app](https://tadegquillien.shinyapps.io/causaljudgment-shiny/).
 
- Note: I plan to enable `cran` installation and program an interactive app in the (hopefully not too distant) future.
+ Note: I plan to enable `cran` installation in the (hopefully not too distant) future.
 
 ## More computational cognitive science / causality research at Edinburgh
 [Bramley lab](https://www.bramleylab.ppls.ed.ac.uk/)

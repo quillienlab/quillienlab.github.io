@@ -60,6 +60,7 @@ We draw on the insights of several different fields, including:
     SI="/Quillien & Lucas 2023 SI.pdf"
     code_and_data="https://osf.io/h42f7/"
     thread="https://twitter.com/TadegQuillien/status/1536385324682723329"
+    app="https://tadegquillien.shinyapps.io/causaljudgment-shiny"
 >}}
 
 {{< publication 
