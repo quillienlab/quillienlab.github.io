@@ -25,38 +25,51 @@ If a link is broken, or you have trouble interpreting the data / reproducing an 
 ## Journal publications
 
 {{< publication 
+    title="Inference and selection in causal explanation" 
+    authors="S. Droop, T. Quillien, N. Bramley" 
+    journal="Open Mind" 
+    year="forthcoming" 
+    pdf="/Droop et al 2027.pdf"
+    cogsci="/Droop Quillien & Bramley 2025.pdf"
+    code_and_data="https://github.com/Stephaniedroop/Collider_cognition/blob/main/README.md"
+>}}
+
+{{< publication 
     title="Luck and intentional action: a causal account" 
     authors="T. Quillien" 
     journal="Open Mind" 
-    year="forthcoming" 
+    year="2026" 
     pdf="/Quillien 2026.pdf"
     code_and_data="https://osf.io/6mbv4/overview"
+    thread="https://bsky.app/profile/tadegquillien.bsky.social/post/3mr3tkqyxcc2j"
 >}}
 
 {{< publication 
     title="Children seek out observations that can reveal a partner’s generosity" 
     authors="L. Schlingloff-Nemecz, T. Quillien, A. Ruggeri" 
     journal="Evolution and Human Behavior" 
-    year="forthcoming" 
+    year="2026" 
     pdf="/Schlingloff-Nemecz et al 2026.pdf"
     code_and_data="https://osf.io/ny4m2/overview?view_only=654f0a3687494ae8a62cc24a22ce6d1d"
+    thread="https://bsky.app/profile/laurasn.bsky.social/post/3mlxnslacws2e"
 >}}
 
 {{< publication 
     title="Who knows what? Bayesian competence inference guides knowledge attribution and information search" 
     authors="M. Mercier, O. Morin, H. Mercier, T. Quillien" 
     journal="Cognition" 
-    year="forthcoming" 
+    year="2026" 
     pdf="/Mercier et al 2026.pdf"
     SI="/Mercier et al 2026 SI.pdf"
-    code_and_data="https://osf.io/aecyr/files/github"    
+    code_and_data="https://osf.io/aecyr/files/github"   
+    thread="https://bsky.app/profile/mariusmercier.bsky.social/post/3mibumkk6722u" 
 >}}
 
 {{< publication 
     title="Factive mindreading reflects the optimal use of limited cognitive resources" 
     authors="T. Quillien, M. Taylor-Davies" 
     journal="Proceedings of the Royal Society B" 
-    year="forthcoming" 
+    year="2026" 
     pdf="/Quillien & Taylor-Davies 2026.pdf"
     SI="/Quillien & Taylor-Davies 2026 SI.pdf"
     code_and_data="https://osf.io/y6jz5"
@@ -67,7 +80,7 @@ If a link is broken, or you have trouble interpreting the data / reproducing an 
     title="Plural causes" 
     authors="C. Konuk, T. Quillien, S. Mascarenhas" 
     journal="Open Mind" 
-    year="forthcoming" 
+    year="2026" 
     pdf="/Konuk et al 2026.pdf"
     code_and_data="https://osf.io/43m5d/?view_only=3d26a80b8e394fa9ad7792a690de8fe6"
     thread="https://x.com/TadegQuillien/status/1844470355551007062"
@@ -243,7 +256,7 @@ If a link is broken, or you have trouble interpreting the data / reproducing an 
     title="An evolutionary model of recombination in social learning" 
     authors="E. Whitaker, T. Quillien, B. Zhao" 
     journal="Proceedings of the Cognitive Science Society" 
-    year="forthcoming" 
+    year="2026" 
     pdf="/Whitaker et al 2026.pdf"
 >}}
 
@@ -251,7 +264,7 @@ If a link is broken, or you have trouble interpreting the data / reproducing an 
     title="When giving more makes you look worse: paradoxical inferences in a Bayesian model of social evaluation" 
     authors="M. Horner, V. Btesh, A. Moore, T. Quillien" 
     journal="Proceedings of the Cognitive Science Society" 
-    year="forthcoming" 
+    year="2026" 
     pdf="/Horner et al 2026.pdf"
     code_and_data="https://github.com/Vbtesh/cogsci2026_inferring-welfare-tradeoff-ratio"
 >}}
@@ -260,7 +273,7 @@ If a link is broken, or you have trouble interpreting the data / reproducing an 
     title="Inferring Arithmetic Skill from Speed and Accuracy" 
     authors="M. Mercier, R. de Lanerolle, O. Morin, T. Quillien, H. Mercier" 
     journal="Proceedings of the Cognitive Science Society" 
-    year="forthcoming" 
+    year="2026" 
     pdf="/Mercier et al 2026 arithmetic.pdf"
     code_and_data="https://github.com/mariusmercier/paper_numeric_competence"
 >}}
@@ -269,7 +282,7 @@ If a link is broken, or you have trouble interpreting the data / reproducing an 
     title="Explaining order effects in counterfactual reasoning" 
     authors="N. Navarre, T. Quillien, D. Lassiter, T. Gerstenberg, N. Bramley" 
     journal="Proceedings of the Cognitive Science Society" 
-    year="forthcoming" 
+    year="2026" 
     pdf="/Navarre et al 2026.pdf"
     code="https://github.com/navarrenicolas/backtracking_counterfactuals"
 >}}
@@ -278,7 +291,7 @@ If a link is broken, or you have trouble interpreting the data / reproducing an 
     title="Assessing alternative models of counterfactual reasoning" 
     authors="B. Rehder, S. Zheng, A. Cao, N. Bramley, T. Quillien" 
     journal="Proceedings of the Cognitive Science Society" 
-    year="forthcoming" 
+    year="2026" 
     pdf="/Rehder et al 2026.pdf"
 >}}
 
@@ -310,14 +323,7 @@ If a link is broken, or you have trouble interpreting the data / reproducing an 
     year="2025" 
 >}}
 
-{{< publication 
-    title="Unifying inference and selection in singular causal explanation" 
-    authors="S. Droop, T. Quillien, N. Bramley" 
-    journal="Proceedings of the Cognitive Science Society" 
-    year="2025" 
-    pdf="/Droop Quillien & Bramley 2025.pdf"
-    code_and_data="https://osf.io/3jh5n/?view_only=5aaf50acc6ed4c67b26d9bfdef939049"
->}}
+
 
 
 {{< publication 

@@ -8,6 +8,15 @@ description: "List of publications"
 
 If a link is broken, or you have trouble interpreting the data / reproducing an analysis / running a model, please feel free to reach out to tadeg.quillien AT gmail.com.
 
+{{< publication 
+    title="Unifying inference and selection in singular causal explanation" 
+    authors="S. Droop, T. Quillien, N. Bramley" 
+    journal="Proceedings of the Cognitive Science Society" 
+    year="2025" 
+    pdf="/Droop Quillien & Bramley 2025.pdf"
+    code_and_data="https://osf.io/3jh5n/?view_only=5aaf50acc6ed4c67b26d9bfdef939049"
+    journal_paper="/Droop et al 2027.pdf"
+>}}
 
 {{< publication 
     title="Plural causes in causal judgment" 
