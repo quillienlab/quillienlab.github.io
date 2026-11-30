@@ -42,7 +42,7 @@ I received my Master's degree in Brain & Cognitive Sciences at the University of
  {{< /bio >}}
 
 {{< bio name="Nicolas Navarre" title="Affiliated graduate student" image="/nicolas_navarre.jpg" alt="nicolas_navarre" width="200" 
- contact="n.s.navarre AT sms.ed.ac.uk" website="https://web-risc.ens.fr/~nnavarre/">}} 
+ contact="n.s.navarre AT sms.ed.ac.uk" website="https://web-risc.ens.fr/~nnavarre/" scholar="https://scholar.google.com/citations?user=JkRcodQAAAAJ&hl=en&oi=ao">}} 
 
  I am interested in studying human learning by modeling the mental representations of causality and concepts more broadly. I aim to make use of theories from natural language semantics to inform the class of mental representations used in causal inference and hypothesis formation. 
  
@@ -50,11 +50,19 @@ I received my Master's degree in Brain & Cognitive Sciences at the University of
 
  {{< /bio >}}
 
- {{< bio name="Christian Odenwald" title="Affiliated graduate student" image="/christian_odenwald.jpg" alt="christian_odenwald" width="200" contact="c.l.odenwald AT sms.ed.ac.uk" >}} 
+ {{< bio name="Christian Odenwald" title="Affiliated graduate student" image="/christian_odenwald.jpg" alt="christian_odenwald" width="200" contact="c.l.odenwald AT sms.ed.ac.uk" scholar="https://scholar.google.com/citations?user=-2O-bXIAAAAJ&hl=en&oi=ao">}} 
 
  I focus on exploring questions related to Actual Causation, an interest sparked by studying the formal semantics of subjunctive conditionals and their potential applications in real-world computational contexts. My current research examines various theories of Actual Causation and the formal properties of causal models.
 
 I have a background in data science and philosophy, which both influence my current research. My previous work in computer vision has given me practical experience in computational methodologies, while my ongoing curiosity about the philosophy of language deepens my interdisciplinary perspective. A key aim of my research is to foster dialogue and collaboration across fields such as philosophy, computer science, psychology, and econometrics.
+ {{< /bio >}}
+
+ {{< bio name="Emily Line" title="Affiliated postdoctoral researcher" image="/emily_line.jpg" alt="emily_line" width="200" contact="eneulin AT ed.ac.uk" scholar="https://scholar.google.com/citations?hl=en&user=hOSvPUwAAAAJ&view_op=list_works" >}}
+
+My research uses mathematical and computational modelling to investigate how people integrate information into their judgements and decisions, with a particular focus on misinformation and unreliable information. I am interested in how people evaluate information, weigh competing explanations, and revise their beliefs in light of new evidence, including how they form causal judgements about why certain events occurred. My work combines experimental design with models of decision-making to examine these questions across legal contexts, health decision-making, and heritage-based misinformation.
+
+I received my PhD in Quantitative Psychology in 2026 and my MS in Statistics in 2023 from the University of Illinois Urbana-Champaign. During this time, I evaluated decision making strategies in multiple contexts using a mathematical framework termed “order-constrained inference.”  Prior to my time at the University of Illinois, I received my MS in Psychology at Arizona State University. I obtained my Bachelor’s degree in Psychology with a minor in Mathematics at the University of Wisconsin-Stout. I am now a postdoctoral researcher at the University of Edinburgh.
+
  {{< /bio >}}
 
 
